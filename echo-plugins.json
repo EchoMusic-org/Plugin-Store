@@ -140,6 +140,19 @@
         "radio",
         "fm"
       ]
+    },
+    {
+      "id": "sidebar-card-style",
+      "name": "侧边栏方块样式",
+      "description": "将侧边栏常用功能恢复为旧版双列方块卡片",
+      "author": "xiaotian2333",
+      "path": "",
+      "repo": "https://github.com/EchoMusic-org/sidebar-card-style",
+      "homepage": "https://github.com/EchoMusic-org/sidebar-card-style",
+      "tags": [
+        "ui",
+        "sidebar"
+      ]
     }
   ]
 }
